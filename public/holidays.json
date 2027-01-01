@@ -1,0 +1,15 @@
+[
+  { "date": "2027-01-01", "occasion": "New Year's Day" },
+  { "date": "2027-01-15", "occasion": "Pongal" },
+  { "date": "2027-01-26", "occasion": "Republic Day" },
+  { "date": "2027-03-10", "occasion": "Ramzan (Idu'l Fitr)" },
+  { "date": "2027-03-26", "occasion": "Good Friday" },
+  { "date": "2027-04-07", "occasion": "Telugu New Year's Day" },
+  { "date": "2027-04-14", "occasion": "Tamil New Year's Day / Dr. B.R.Ambedkar's Birthday" },
+  { "date": "2027-04-19", "occasion": "Mahaveer Jayanti" },
+  { "date": "2027-05-17", "occasion": "Bakrid (Idul Zuha)" },
+  { "date": "2027-08-25", "occasion": "Krishna Jayanthi" },
+  { "date": "2027-10-08", "occasion": "Ayutha Pooja" },
+  { "date": "2027-10-28", "occasion": "Deepavali" },
+  { "date": "2027-12-03", "occasion": "Optional Holiday", "type": "optional" }
+]
